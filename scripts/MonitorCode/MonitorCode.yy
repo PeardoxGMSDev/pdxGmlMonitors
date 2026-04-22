@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"MonitorCode",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"MonitorCode",
+  "parent":{
+    "name":"MonitorTest",
+    "path":"MonitorTest.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
